@@ -67,6 +67,10 @@ Each household picks its own currency in Settings. Pakistani rupee (PKR) is the 
 
 Report vulnerabilities as described in [SECURITY.md](SECURITY.md). Please don't open public issues for them.
 
+## Who built this
+
+I'm Usama Rehman, an independent systems and AI engineer. I build custom CRMs, AI phone agents and coded automations, deploy each one on its own server and stay on to run it. If your business needs its own finance, billing or CRM app built and hosted, [start a project](https://www.usamarehman.dev/#contact).
+
 ## License
 
 Hisaab is released under the [GNU Affero General Public License v3.0](LICENSE). If you run a modified version for other people over a network, you must offer them its source code.
